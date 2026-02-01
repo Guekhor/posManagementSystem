@@ -1,0 +1,9 @@
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.csproj.AssemblyReference.cache
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.adminAddUsers.resources
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.adminDashboard.resources
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.Form1.resources
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.MainForm.resources
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.Properties.Resources.resources
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.RegisterForm.resources
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.csproj.GenerateResource.cache
+D:\YEAR_3\Cs\POS_ManagementSystem\obj\Debug\POS_ManagementSystem.csproj.CoreCompileInputs.cache
